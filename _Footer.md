@@ -1,0 +1,1 @@
+`[About CEO Of E-electronics](https://docs.google.com/document/d/1KPuJ8SBK76CrLAOgzQXkJR4ImsmUEj-sRCvcTwWTepw/edit?usp=drivesdk)`
